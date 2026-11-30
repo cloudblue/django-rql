@@ -524,14 +524,14 @@ bcrypt = ["bcrypt"]
 
 [[package]]
 name = "django-fsm"
-version = "5.0.1"
+version = "5.0.2"
 description = "State machines for Python objects and Django models."
 optional = false
 python-versions = ">=3.10"
 groups = ["test"]
 files = [
-    {file = "django_fsm-5.0.1-py3-none-any.whl", hash = "sha256:5e8673f9ac50db2df8e2234608541641ea1bf6364f4296269ef36b88a78a1daf"},
-    {file = "django_fsm-5.0.1.tar.gz", hash = "sha256:afffa8aa8dcd5cb234451e56562392b3bded2838b04913f038230cd15c2c9b76"},
+    {file = "django_fsm-5.0.2-py3-none-any.whl", hash = "sha256:99d2bd921a01f5ffeeb5f7045753bb3a83ceb3b0b7efa55e86f71f8c0ac55019"},
+    {file = "django_fsm-5.0.2.tar.gz", hash = "sha256:37782ac37ac07d74831cd21563be5fb112f0c9f994da7e01c3f93b2700a8669c"},
 ]
 
 [package.extras]
