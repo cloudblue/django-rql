@@ -44,7 +44,7 @@ jobs:
       # container. The scanner CLI now runs directly on the runner, so the
       # paths coverage.py writes are already the right ones.
       - name: SonarQube scan
-        uses: SonarSource/sonarqube-scan-action@v8
+        uses: SonarSource/sonarqube-scan-action@v9
         env:
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
       - name: SonarQube quality gate check
